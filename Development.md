@@ -6,7 +6,7 @@ Pushes to **develop** are deployed as SNAPSHOTS to Maven central.
 
 # Releasing
 
-Gitflow is used in the project with the [gitflow-maven-plugin](https://github.com/aleksandr-m/gitflow-maven-plugin).
+We use [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) with the [gitflow-maven-plugin](https://github.com/aleksandr-m/gitflow-maven-plugin).
 
 To create a release simply execute
 

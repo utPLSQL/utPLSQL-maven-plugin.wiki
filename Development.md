@@ -12,4 +12,10 @@ To create a release simply execute
 
     mvn gitflow:release
 
+# Local Development
 
+To run the test locally start an Oracle database and install utPLSQL and the demo project. This can be done using the scripts in the /scripts directory:
+
+* 0_start_db.sh
+* 1_install_utplsql.sh
+* 2_install_demo_project.sh
